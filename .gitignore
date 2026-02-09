@@ -1,0 +1,35 @@
+# Ignore media output files (videos are large)
+media/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Manim specific
+*.tex
+*.dvi
+*.aux
+*.log
+
+# Keep structure but ignore content
+!media/.gitkeep
